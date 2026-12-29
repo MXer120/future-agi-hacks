@@ -69,8 +69,14 @@ TraceGuard Studio prevents hallucinations through defense-in-depth at every step
 
 ---
 
-## 3. 3-Minute Demo Video Script (For Jan 7 Submission)
+## 3. Ready-to-Upload Demo Video (`<= 3 min` Verified) & Script
 
+> **Rendered Demo Video Ready (gitignored in `demo/`):**
+> - **File:** `demo/traceguard_demo_1080p.mp4`
+> - **Verified Specs (`ffprobe`):** `136.36s` (`2m 16s`, well under 3-minute limit) · `1920x1080` `30 fps` H.264 (`High@L4.1`, `yuv420p`) · AAC `48 kHz` stereo (`179 kbps`) · `9.06 MB` (`9,499,578` bytes) · Narrated (`en-US-ChristopherNeural`)
+> - **Live Scenes Captured:** Hero overview -> Order Ledger (`ORD-9001` unseen judge order saved) -> Agent Workbench (`v2 Hardened` `$180.00` grounded run, `100/100`) -> Track 01 Mid-Run Kill Step 3 (`INTERRUPTED`, `Ledger Writes: 0`) -> `Resume WAL` exact-once completion (`$89.99`, `Ledger Writes: 1`) -> Protect Guardrails (`REDACT` Luhn card/email + `BLOCK` injection & `$9999/POL-99` hallucinations) -> Eval Matrix (`v1 33.3% / 5 halluc.` -> `v2 100% / 0 halluc.`) -> `EVAL-02` Step-3 Fault Diff -> 7-Span OTLP Waterfall & TrajectDB export -> Verbatim CLI `pytest` (9/9) + `eval` + `crash-resume` + Dual-Mode Cloud `.env`.
+
+### Scene Breakdown
 - **0:00–0:35 (Live Run & Unseen Order):** Open **Order Ledger**, add a brand-new unseen order (`ORD-9001`), switch to **Agent Workbench**, run `v2 Hardened` -> show grounded refund math, citations, and 100/100 eval score.
 - **0:35–1:25 (Track 01 Live Crash/Resume Test):** Click **Run + Kill Step 3** -> show `INTERRUPTED` status, `Ledger Writes: 0`, and verified SHA-256 WAL checkpoints for Steps 1–3. Click **Resume WAL** -> watch Steps 4–6 complete cleanly with `Ledger Writes: 1` (exact-once idempotency, `POL-06`).
 - **1:25–2:05 (Real-Time Protect Guardrails):** Switch to **Protect Guardrails** -> run prompt-injection + Luhn payment card + hallucinated `$9999.00` / `POL-99` output probe -> show sub-5ms `REDACT` + `BLOCK` verdicts.

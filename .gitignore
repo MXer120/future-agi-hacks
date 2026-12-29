@@ -29,6 +29,7 @@ omega-adapter/dist/
 
 # Screenshots / temp artifacts
 tmp/
+demo/
 *.log
 .DS_Store
 Thumbs.db
