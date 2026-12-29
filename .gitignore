@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Local runtime state & databases
+*.db
+*.db-wal
+*.db-shm
+data/runtime/
+exports/
+
+# Secrets & environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Node (optional omega-adapter)
+node_modules/
+omega-adapter/dist/
+
+# Screenshots / temp artifacts
+tmp/
+*.log
+.DS_Store
+Thumbs.db

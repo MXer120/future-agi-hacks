@@ -1,0 +1,15 @@
+{
+  "name": "traceguard-omega-adapter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Optional @future-agi/omega durable TypeScript companion adapter for TraceGuard Studio",
+  "scripts": {
+    "start": "node --experimental-strip-types agent.ts"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "^0.1.0",
+    "@future-agi/omega-sdk": "^0.1.0",
+    "@traceai/fi-core": "^0.1.0"
+  }
+}

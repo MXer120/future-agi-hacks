@@ -1,0 +1,7 @@
+# Core TraceGuard Studio runs with 0 external packages (Python 3.10+ stdlib only).
+# Install these optional official Future AGI SDK packages for live cloud tracing & NLI evals:
+# fi-instrumentation-otel>=1.5.2
+# agent-learning-kit>=0.3.9
+# trajectdb>=1.13.2
+# openai>=1.50.0
+pytest>=8.0.0

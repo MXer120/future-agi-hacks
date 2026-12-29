@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "traceguard-studio"
+version = "1.0.0"
+description = "Future AGI Observability, Real-Time Guardrail, Durable Crash-Resume & Automated Eval Agent Studio"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+futureagi = [
+  "fi-instrumentation-otel>=1.5.2",
+  "agent-learning-kit>=0.3.9",
+  "trajectdb>=1.13.2",
+]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[project.scripts]
+traceguard = "cli:main"
